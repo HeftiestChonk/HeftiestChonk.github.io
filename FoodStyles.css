@@ -1,0 +1,65 @@
+h1 {
+    text-align: center;
+}
+
+#Pierogi ul {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    background: url(FoodPics/Pierogi.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 1em;
+    min-width: 20em;
+    padding: 0;
+}
+
+#Pierogi li {
+    margin: .5em;
+    background-size: cover;
+    background-color: rgba(255, 255, 255, 0.700);
+    border-radius: 1em;
+    padding: .5em;
+    list-style: none;
+}
+
+#Pizza {
+    background: rgba(255, 255, 255, 0.550);
+    border-radius: 1em;
+}
+
+#Carbonara {
+    /* background: url(FoodPics/Carbonara.jpg);
+    background-size: cover;
+    background-position: center; */
+    background-color: rgba(255, 255, 255, 0.550);
+    border-radius: 1em;
+}
+
+article {
+    margin-bottom: 1em;
+    padding-left: 1em;
+    padding-right: 1em;
+}
+
+img {
+    width: 50%;
+}
+
+@media screen and (min-width: 900px) {
+    main {
+        display: grid;
+        grid-template-columns: 1fr 3fr 3fr;
+        grid-template-areas:
+            "left right right"
+            "left mid-mid mid-right"
+    }
+
+    #Pierogi ul {
+        flex-wrap: nowrap;
+    }
+
+    #Pierogi {
+        grid-area: right;
+    }
+}

@@ -1,0 +1,112 @@
+body h1 {
+    text-align: center;
+}
+
+table,
+tr,
+td {
+    width: auto;
+    padding: .75em;
+    margin: .25em;
+    text-align: center;
+    /* border: .1em solid black; */
+    background-color: lightblue;
+}
+
+table {
+    padding: .25em;
+    width: 90%;
+    margin: auto;
+    background-color: gray;
+    border-radius: .5em;
+}
+
+section>article>p {
+    margin: 3%;
+    text-align: justify;
+}
+
+article>figure {
+    width: 80%;
+    margin: auto;
+}
+
+article ul li {
+    margin: auto 1em auto 0;
+}
+
+article {
+    padding: 1em;
+    margin: .5em;
+}
+
+#Music {
+    background: rgba(255, 255, 255, 0.550);
+    border-radius: 1em;
+}
+
+#Hobbies {
+    background: rgba(255, 255, 255, 0.550);
+    border-radius: 1em;
+}
+
+#Sports {
+    background: rgba(255, 255, 255, 0.550);
+    border-radius: 1em;
+}
+
+/* Large screen */
+@media screen and (min-width: 900px) {
+    /* 
+    html {
+        background: url(Wide);
+        background-size: cover;
+    } */
+
+    main {
+        display: grid;
+        grid-template-columns: 1fr 6fr;
+        grid-template-areas:
+            "left right";
+        column-gap: 2.5%;
+    }
+
+    nav {
+        flex-direction: column;
+        grid-area: left;
+        margin-bottom: 1em;
+    }
+
+    nav a {
+        width: 70%;
+        /* gap: em; */
+        align-items: start;
+    }
+
+    figure {
+        margin: 1em .5em;
+    }
+
+    /* Music I like */
+    body>main>section> :nth-child(2) {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: "top top" "left mid-right" "left bot-right";
+    }
+
+    body>main>section> :nth-child(2)>h2 {
+        grid-area: top;
+    }
+
+    body>main>section> :nth-child(2)>table {
+        grid-area: left;
+    }
+
+    body>main>section> :nth-child(2)>p {
+        grid-area: mid-right;
+    }
+
+    body>main>section> :nth-child(2)>figure {
+        grid-area: bot-right;
+    }
+}

@@ -1,0 +1,160 @@
+@font-face {
+    font-family: 'VarelaRound-Regular';
+    src: url(Varela_Round/VarelaRound-Regular.ttf);
+}
+
+html {
+    font-family: "VarelaRound-Regular", "sans-serif";
+    background: url(Sky.jpg);
+    background-size: cover;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: rgba(0, 0, 139, 0.500);
+    border: .25em dashed rgba(255, 255, 255, 0.650);
+    border-radius: 2rem 2rem;
+    align-items: center;
+    padding: 0 auto;
+}
+
+nav h2 {
+    width: 100%;
+    text-align: center;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    display: block;
+    width: 20%;
+    text-align: center;
+    background-color: lightgray;
+    margin: .25em auto;
+    padding: 1em;
+    margin-bottom: 2%;
+    border: .2em solid gray;
+    border-radius: 8rem 8rem;
+}
+
+a:hover {
+    background-color: blue;
+}
+
+nav a[href=""] {
+    background-color: yellow;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+#intro {
+    padding: 1em;
+    border: .2em solid black;
+    background-color: #B8F080;
+    border-radius: 2em;
+    margin: 1em 0;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    background: rgba(112, 124, 255, 0.55);
+    justify-content: space-around;
+    text-align: center;
+    padding: 2em 0;
+}
+
+#town {
+    background-color: white;
+    border: .25em solid lightblue;
+    border-radius: 2em;
+    padding: .25em 1em;
+}
+
+figcaption {
+    font-size: .85em;
+}
+
+img {
+    width: 100%;
+}
+
+/* figure {
+    margin: 1em 1em;
+} */
+
+aside {
+    text-align: center;
+}
+
+aside h1 {
+    text-align: center;
+}
+
+aside li {
+    /* border-bottom: .2em dashed black; */
+    padding: .5em;
+    border-radius: 1em;
+    margin-top: 1em;
+    background-color: #80F0F0;
+}
+
+
+/* Large screen */
+@media screen and (min-width: 900px) {
+    /* 
+    html {
+        background-size: cover;
+    } */
+
+    main {
+        display: grid;
+        grid-template-columns: 1fr 4fr 2fr;
+        grid-template-areas:
+            "left top-mid right"
+            "left mid-mid right";
+        column-gap: 2.5%;
+    }
+
+    nav {
+        flex-direction: column;
+        grid-area: left;
+        margin-bottom: 1em;
+    }
+
+    nav a {
+        width: 70%;
+        align-items: start;
+    }
+
+    figure {
+        margin: 1em .5em;
+    }
+
+    #intro {
+        grid-area: top-mid;
+        column-count: 2;
+    }
+
+    #town {
+        grid-area: mid-mid;
+        margin-bottom: auto;
+    }
+
+    aside {
+        grid-area: right;
+    }
+
+    footer {
+        display: flex;
+        flex-direction: row;
+        background: rgba(112, 124, 255, 0.55);
+        justify-content: space-around;
+        padding: 2em 0;
+    }
+}
